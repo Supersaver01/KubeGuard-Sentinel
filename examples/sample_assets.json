@@ -1,0 +1,39 @@
+[
+  {
+    "id": "demo-asset-001",
+    "type": "cloud_security",
+    "name": "Synthetic KubeGuard Sentinel asset",
+    "attributes": {
+      "privileged": true,
+      "run_as_non_root": false,
+      "read_only_root_fs": false,
+      "host_network": true,
+      "host_path_mount": true,
+      "image_tag": "latest",
+      "resource_limits": false,
+      "network_policy": false,
+      "service_account_token": true,
+      "rbac_wildcard": true,
+      "liveness_probe": false,
+      "owner": "platform-team"
+    }
+  },
+  {
+    "id": "demo-asset-002",
+    "type": "reference",
+    "name": "Hardened reference asset",
+    "attributes": {
+      "privileged": false,
+      "run_as_non_root": true,
+      "read_only_root_fs": true,
+      "host_network": false,
+      "host_path_mount": false,
+      "image_tag": "restricted",
+      "resource_limits": true,
+      "network_policy": true,
+      "service_account_token": false,
+      "rbac_wildcard": false,
+      "liveness_probe": true
+    }
+  }
+]
