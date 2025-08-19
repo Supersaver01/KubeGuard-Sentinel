@@ -1,0 +1,8 @@
+site_name: KubeGuard Sentinel
+site_description: Kubernetes workload, cluster and admission security checks
+nav:
+  - Home: README.md
+  - Architecture: docs/architecture.md
+  - Threat model: docs/threat-model.md
+  - CLI: docs/cli-guide.md
+  - Deployment: docs/deployment.md
