@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: kubeguard-sentinel
+  namespace: kubeguard-sentinel
+spec:
+  selector:
+    app: kubeguard-sentinel
+  ports:
+    - name: http
+      port: 8765
+      targetPort: 8765
